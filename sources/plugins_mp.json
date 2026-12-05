@@ -48,7 +48,7 @@
     {
       "name": { "en": "Anti DMCA" },
       "author": "@levende",
-      "url": "https://levende.github.io/lampa-plugins/anti-dmca.js",
+      "url": "https://lampa-pack.github.io/anti-dmca.js",
       "description": {
         "ru": "Обходит ограничения Lampa.mx по DMCA блокировке контента.",
         "uk": "Обходить обмеження Lampa.mx щодо блокування контенту DMCA.",
