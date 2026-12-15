@@ -1,5 +1,5 @@
 {
-  "updateDate": "16.11.2026",
+  "updateDate": "15.12.2026",
   "plugins": [
     {
       "name": { "en": "MyShows" },
@@ -856,10 +856,11 @@
     },    
     {
       "name": { "en": "Lumio Online" },
-      "url": "http://beta.mitsu.tv/plugins/lumio.js",
+      "url": "http://lumio.love",
       "description": {
-        "uk": "Lumio онлайн.",
-        "en": "Lumio online."
+        "ru": "Lumio онлайн. Любимые фильмы и сериалы в знакомой Lampa. Выбирай источник, озвучку и доступное качество в одном интерфейсе.",
+        "uk": "Lumio онлайн. Улюблені фільми та серіали на знайомому сервісі Lampa. Обирай джерело, озвучку та доступну якість в одному інтерфейсі.",
+        "en": "Lumio online. Your favorite movies and TV shows on Lampa. Choose the source, audio track, and available quality—all in one interface."
       },
       "category": { "ru": "Дополнительный онлайн", "uk": "Додатковий онлайн", "en": "Additional online" }
     },    
