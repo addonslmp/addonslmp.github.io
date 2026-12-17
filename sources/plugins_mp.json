@@ -1,5 +1,5 @@
 {
-  "updateDate": "15.12.2026",
+  "updateDate": "17.12.2026",
   "plugins": [
     {
       "name": { "en": "MyShows" },
@@ -596,6 +596,17 @@
         "en": "Комплексне покращення інтерфейсу: панелі, мітки, теми, керування кнопками."
       },
       "category": { "ru": "Интерфейс", "uk": "Інтерфейс", "en": "Interface" }
+    },
+    {
+      "name": { "ru": "WASM-звук для Lampa", "uk": "WASM-звук для Lampa", "en": "WASN sound for Lampa" },
+      "author": "@cash94",
+      "url": "https://cash94.github.io/lampa/wasm.js",
+      "description": {
+        "ru": "Плагин добавляет возможность смотреть торренты в Lampa во встроенном плеере Lampa с возможностью выбора аудиодорожки.",
+        "uk": "Плагін додає можливість дивитися торренти в Lampa у вбудованому плеєрі Lampa з можливістю вибору аудіодоріжки.",
+        "en": "The plugin adds the ability to watch torrents in Lampa using the built-in Lampa player with the option to select an audio track."
+      },
+      "category": { "ru": "Торрент", "uk": "Торрент", "en": "Torrent" }
     },    
     {
       "name": { "en": "Torrent Manager" },
@@ -1285,6 +1296,17 @@
         "en": "Plugin mod by @levende. Adds streaming buttons, where projects were released, and production studios to the card. It is possible to adjust indents, sizes and centering on smartphones."
       },
       "category": { "ru": "Плагины от Ko31k", "uk": "Плагіни від Ko31k", "en": "Plugins by Ko31k" }
+    },
+    {
+      "name": { "ru": "Видео до 4К", "uk": "Відео до 4K", "en": "Video to 4K" },
+      "author": "@BazarNetUA",
+      "url": "https://kinohub.uk/upscale4k.js",
+      "description": {
+        "ru": "Улучшает качество изображения в реальном времени при просмотре фильмов, сериалов, мультфильмов и аниме.<br>Работает во встроенном плеере на устройствах с поддержкой WebGL 2. Результат зависит от мощности устройства и качества оригинального видео.",
+        "uk": "Покращує якість зображення в реальному часі під час перегляду фільмів, серіалів, мультфільмів та аніме.<br>Працює у вбудованому плеєрі на пристроях із підтримкою WebGL 2. Результат залежить від потужності пристрою та якості оригінального відео.",
+        "en": "Improves image quality in real time when watching movies, TV series, cartoons, and anime.<br>Works in the built-in player on devices that support WebGL 2. The result depends on the device's performance and the quality of the original video."
+      },
+      "category": { "ru": "Плагины от BazarNet", "uk": "Плагіни від BazarNet", "en": "Plugins by BazarNet" }
     },    
     {
       "name": { "ru": "Редирект на BazarNetUa", "uk": "Редірект на BazarNetUa",  "en": "Redirect to BazarNetUa" },
