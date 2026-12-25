@@ -1,5 +1,5 @@
 {
-  "updateDate": "17.12.2026",
+  "updateDate": "25.12.2026",
   "plugins": [
     {
       "name": { "en": "MyShows" },
@@ -872,6 +872,17 @@
         "ru": "Lumio онлайн. Любимые фильмы и сериалы в знакомой Lampa. Выбирай источник, озвучку и доступное качество в одном интерфейсе.",
         "uk": "Lumio онлайн. Улюблені фільми та серіали на знайомому сервісі Lampa. Обирай джерело, озвучку та доступну якість в одному інтерфейсі.",
         "en": "Lumio online. Your favorite movies and TV shows on Lampa. Choose the source, audio track, and available quality—all in one interface."
+      },
+      "category": { "ru": "Дополнительный онлайн", "uk": "Додатковий онлайн", "en": "Additional online" }
+    },
+    {
+      "name": { "en": "Luma Vision" },
+      "author": "@lumavision",
+      "url": "https://lumavision.online/p",
+      "description": {
+        "ru": "Кино и сериалы на вашем телевизоре.<br>Работает сразу после установки: без регистрации и кодов. Premium подключается по QR, когда захочется больше.",
+        "uk": "Кіно та серіали на вашому телевізорі.<br>Працює відразу після встановлення: без реєстрації та кодів. Premium підключається за допомогою QR-коду, коли захочеться більше.",
+        "en": "Movies and series on your TV.<br>Works immediately after installation: no registration or codes required. Premium can be activated via QR code when you want more."
       },
       "category": { "ru": "Дополнительный онлайн", "uk": "Додатковий онлайн", "en": "Additional online" }
     },    
